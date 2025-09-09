@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>My Resume</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h1 {
+            margin-bottom: 5px;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .section h2 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Gokul Gokul</h1>
+        <p>Email: gokul@example.com | Phone: +91 12345 67890</p>
+    </header>
+
+    <div class="section">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Responsive Web Design</li>
+            <li>Problem Solving</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        <p>Bachelor of Computer Science, XYZ University, 2023</p>
+    </div>
+
+    <div class="section">
+        <h2>Experience</h2>
+        <p>i learn front end developing - Assisted in developing web pages and user interfaces.</p>
+    </div>
+
+    <div class="section" style="text-align: center;">
+        <button onclick="downloadResume()">Download Resume</button>
+    </div>
+
+    <script>
+        function downloadResume() {
+            alert("Resume download feature will be added soon!");
+            // Later you can link to an actual file like:
+            // window.location.href = 'resume.pdf';
+        }
+    </script>
+
+</body>
+</html>
